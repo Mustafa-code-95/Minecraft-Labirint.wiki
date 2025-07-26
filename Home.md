@@ -1,7 +1,7 @@
 # Minecraft Labirint
 Dieses spiel wurde am `26.07.2025` von mir geschrieben in `Python` in der game engine `ursina`.
 
-<img width="1600" height="720" alt="labirint" src="https://github.com/user-attachments/assets/671ce3b8-a91e-4285-8aae-528883701a0e" />
+<img width="1600" height="420" alt="labirint" src="https://github.com/user-attachments/assets/671ce3b8-a91e-4285-8aae-528883701a0e" />
 
 **Steuerung:**
 
